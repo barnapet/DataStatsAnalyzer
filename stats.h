@@ -9,13 +9,15 @@
  *
  *****************************************************************************/
 /**
- * @file <Add File Name> 
- * @brief <Add Brief Description Here >
+ * @file <stats.h> 
+ * @brief <Statistics and Analysing Data>
  *
- * <Add Extended Description Here>
+ * <Couple of functions that can analyze an array of unsigned char data items 
+ * and report analytics on the maximum, minimum, mean, and median of the data 
+ * set. In addition, data set will be reordered from large to small>
  *
- * @author <Add FirsName LastName>
- * @date <Add date >
+ * @author <Peter Barna>
+ * @date <2025-10-17>
  *
  */
 #ifndef __STATS_H__
